@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/etUserId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter User ID"
+        android:layout_marginTop="20dp"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etCourseCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Course Code"
+        android:layout_marginTop="20dp"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etDay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Day (e.g. Monday)"
+        android:layout_marginTop="20dp"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Time (e.g. 10:00 AM)"
+        android:layout_marginTop="20dp"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/btnUpdateSchedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update Schedule"
+        android:backgroundTint="@color/blue"
+        android:layout_marginTop="40dp"/>
+
+    <Button
+        android:id="@+id/btnDeleteSchedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delete Schedule"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnshowAllacademic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show All Schedule"
+        android:layout_marginTop="150dp"
+        android:backgroundTint="@color/yellow"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

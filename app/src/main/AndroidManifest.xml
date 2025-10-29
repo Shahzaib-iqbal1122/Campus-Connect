@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <meta-data
+        android:name="AthenaAnalytics.setDebug"
+        android:value="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyUniversityProject"
+        tools:targetApi="35">
+        <activity
+            android:name=".bottomBarButtom.BottomProfile.HelpsAndFaQs"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AllProfessor.ListOfProfessor.AdminListOfProfessor"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AllProfessor.AdminShowAllProfessor"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Faculty.showAllFaculty.ShowAllProssorForAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Grade.showAllGrade.Admin_ShowAllGrades"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AcdemicSchdule.showallAcademic.showAllAcademic"
+            android:exported="false" />
+        <activity
+            android:name=".admin.SamesterAndDegree.AllDandSforAdmin.AdminSandD"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddUser.showAllUser.ShowAllUsers"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Location.ShowAllLocation"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Location.AdminLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Admin.showallAdmin.ShowAllAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Admin.AddAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.EmergencyContects.AdminShowContactsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.EmergencyContects.AdminAddContects"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Discussion.AdminDiscussion"
+            android:exported="false" />
+        <activity
+            android:name=".admin.addEvent.showallEvent.AllEventforAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".admin.addNotification.ShowAllNotification.ShowAllNotificationForAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddClub.UserJoinedClub.UserjoinedClubAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddClub.ShowAllClub.Admin_Show_All_Club"
+            android:exported="false" />
+        <activity
+            android:name=".bottomBarButtom.Discussion.Discussion"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Faculty.AdminFaculty"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Faculty.Faculty"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Grade.Grade"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AcdemicSchdule.AdminAcdemicSchdule"
+            android:exported="false" />
+        <activity
+            android:name=".admin.SamesterAndDegree.SamesterAndDegree"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddUser.AdminUserAdd"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddClub.ClubDetails"
+            android:exported="false" />
+        <activity
+            android:name=".admin.addNotification.addNotification"
+            android:exported="false" />
+        <activity
+            android:name=".bottomBarButtom.notification.Notification"
+            android:exported="false" />
+        <activity
+            android:name=".admin.addEvent.EventDetails"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".admin.addEvent.AddEvent" -->
+        <!-- android:exported="false" -->
+        <!-- tools:ignore="MissingClass" /> -->
+        <activity
+            android:name=".admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".functionalActivities.Emergency.Emergency"
+            android:exported="true" />
+        <activity
+            android:name=".functionalActivities.ClubSpahre.ClubSphare"
+            android:exported="true" />
+        <activity
+            android:name=".functionalActivities.EventHorizon.EventHorizon"
+            android:exported="true" />
+        <activity
+            android:name=".functionalActivities.CampusMap"
+            android:exported="true" />
+        <activity
+            android:name=".functionalActivities.StudentHub"
+            android:exported="true" />
+        <activity
+            android:name=".bottomBarButtom.BottomProfile.BottomProfileAccount"
+            android:exported="true" />
+        <activity
+            android:name=".dashboard.Dashboard"
+            android:exported="true" />
+        <activity
+            android:name=".login.Reset_pass_activity"
+            android:exported="true" />
+        <activity
+            android:name=".login.Forget_pass_activity"
+            android:exported="true" />
+        <activity
+            android:name=".login.Login_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/my_map_api_key" />
+    </application>
+
+</manifest>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_marginTop="40dp"
+    >
+
+    >
+
+    <EditText
+        android:id="@+id/admin_email_edittext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Admin Email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/admin_password_edittext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Admin Password"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/save_admin_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Admin"
+        android:padding="12dp"
+        android:backgroundTint="@color/blue"
+        />
+
+    <EditText
+        android:id="@+id/admin_Delete_edittext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Admin Id"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:layout_marginTop="120dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/AdminDeletebtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#DD0A2A"
+        android:text="Delete Admin"
+        />
+
+    <Button
+        android:id="@+id/showallAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#F3CC07"
+        android:layout_marginTop="120dp"
+        android:textSize="23dp"
+        android:text="Show All Admin " />
+
+</LinearLayout>

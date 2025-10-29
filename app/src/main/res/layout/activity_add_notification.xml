@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/grey"
+    tools:context=".admin.addEvent.EventDetails">
+
+
+    <!-- EditText for Event Name -->
+    <EditText
+        android:id="@+id/NotificationName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_corners"
+        android:hint="Notification Name"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:layout_marginTop="50dp"
+        android:textColorHint="@color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="20dp" />
+
+    <!-- EditText for Event Description -->
+    <EditText
+        android:id="@+id/NotificationDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="Notification Description"
+        android:padding="12dp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:gravity="top"
+        android:background="@drawable/rounded_corners"
+        app:layout_constraintTop_toBottomOf="@id/NotificationName"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Add Event Button -->
+    <Button
+        android:id="@+id/btnAddNotification"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Notification"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        app:layout_constraintTop_toBottomOf="@id/NotificationDescription"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <!-- EditText for Entering Event ID to Delete -->
+
+    <!-- Delete Event Button -->
+
+    <EditText
+        android:id="@+id/NotificationIdToDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="124dp"
+        android:background="@drawable/rounded_corners"
+        android:hint="Enter Notification id to delete"
+        android:padding="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/btnAddNotification"
+        tools:layout_editor_absoluteX="20dp" />
+
+    <Button
+        android:id="@+id/btnDeleteNotification"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Delete Notification"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        app:layout_constraintTop_toBottomOf="@id/NotificationIdToDelete"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+
+    <Button
+        android:id="@+id/btnshowNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="64dp"
+        android:backgroundTint="@color/yellow"
+        android:text="Show All Notification"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnDeleteNotification" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

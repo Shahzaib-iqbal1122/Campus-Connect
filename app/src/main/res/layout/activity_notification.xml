@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Stylish Notification Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📢 Notifications"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:background="@drawable/rounded_corners"
+        android:backgroundTint="@color/yellow"
+        android:padding="12dp"
+        android:layout_marginTop="40dp"
+        android:elevation="8dp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-black"/>
+
+    <!-- Recycler View for Notifications -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewNotification"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:padding="8dp"
+        android:background="@android:color/transparent" />
+</LinearLayout>
